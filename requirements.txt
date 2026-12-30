@@ -1,0 +1,4 @@
+# Only needed for the FastAPI layer; the core package is stdlib-only.
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9

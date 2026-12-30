@@ -1,0 +1,77 @@
+{
+  "description": "Labelled retrieval evaluation set for the sample documents in sample_docs/. Sample data written for this project; each question names the one source file that should answer it. Includes a few paraphrased questions, which lexical TF-IDF is expected to find harder than keyword questions.",
+  "questions": [
+    {
+      "expected_source": "retrieval-basics.md",
+      "question": "How does chunking help retrieval?"
+    },
+    {
+      "expected_source": "retrieval-basics.md",
+      "question": "Why cite sources in an answer?"
+    },
+    {
+      "expected_source": "retrieval-basics.md",
+      "question": "What is retrieval-augmented generation?"
+    },
+    {
+      "expected_source": "retrieval-basics.md",
+      "question": "What keeps an idea that straddles a chunk boundary findable?"
+    },
+    {
+      "expected_source": "tfidf-explained.md",
+      "question": "What does TF-IDF measure?"
+    },
+    {
+      "expected_source": "tfidf-explained.md",
+      "question": "Why do common words get low weight in TF-IDF?"
+    },
+    {
+      "expected_source": "tfidf-explained.md",
+      "question": "Can TF-IDF match synonyms?"
+    },
+    {
+      "expected_source": "tfidf-explained.md",
+      "question": "How do embedding models match meaning instead of exact words?"
+    },
+    {
+      "expected_source": "project-notes.txt",
+      "question": "Does this knowledge base need an API key or network access?"
+    },
+    {
+      "expected_source": "project-notes.txt",
+      "question": "How do I add a new document to the knowledge base?"
+    },
+    {
+      "expected_source": "project-notes.txt",
+      "question": "What file types are loaded from the documents folder?"
+    },
+    {
+      "expected_source": "project-notes.txt",
+      "question": "How is the extractive answer produced from retrieved chunks?"
+    },
+    {
+      "expected_source": "retrieval-basics.md",
+      "question": "Splitting long documents into smaller passages before indexing"
+    },
+    {
+      "expected_source": "retrieval-basics.md",
+      "question": "Verifying claims made by the system"
+    },
+    {
+      "question": "Breaking text into pieces before searching it",
+      "expected_source": "retrieval-basics.md"
+    },
+    {
+      "question": "How can readers check whether a claim is trustworthy?",
+      "expected_source": "retrieval-basics.md"
+    },
+    {
+      "question": "Finding relevant material before composing a reply",
+      "expected_source": "retrieval-basics.md"
+    },
+    {
+      "question": "Which words matter most in a collection of files?",
+      "expected_source": "tfidf-explained.md"
+    }
+  ]
+}

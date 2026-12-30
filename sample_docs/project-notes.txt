@@ -1,0 +1,14 @@
+Project Notes (sample data)
+
+This knowledge base runs fully offline. It uses only the Python standard
+library, so there is no API key to configure and no network call is made
+when answering a question.
+
+The answer step is extractive: it quotes the most relevant sentence from
+the top retrieved chunk and lists the cited source chunks underneath. A
+future version can pass those same retrieved chunks to a large language
+model to synthesise a fluent answer while keeping the citations.
+
+Documents are loaded from a folder of Markdown and plain-text files. Adding
+a document means dropping a new file into the folder and running the tool
+again; the index is rebuilt in memory on each run.
